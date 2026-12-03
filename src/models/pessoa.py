@@ -147,7 +147,7 @@ class ModelPessoas:
         """
 
         # GERANDO VALORES
-        estado_civil =  faker.random_element(["SOL", "CAS", "SEP", "DIV", "VIU"])
+        estado_civil =  faker.random_element(["SOLTEIRO", "CASADO", "SEPARADO", "DIVORCIADO", "VIUVO"])
         valores = (
             fk_pessoas,  # FK da tabela PESSOAS
             para_ascii(faker.name())[:35],  # Nome do pai
